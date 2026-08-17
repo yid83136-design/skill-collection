@@ -6,7 +6,6 @@ description: >
   输出包含:方法论批判分析(2000+字)、实验评估(1000+字,含数据集分析)、优劣评价、作者质问问题、影响力评估。
   遵循 NeurIPS/ICML/ICLR/ACL 审稿标准。
   不适用于：论文 PDF 内容提取(那种用 paper-reader),也不适用于论文全文翻译(那种用 paper-translation)。
-author: Claude (克劳德)
 version: 1.0.1
 ---
 
