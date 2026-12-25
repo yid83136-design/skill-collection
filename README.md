@@ -1,5 +1,7 @@
 # codex-skills
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 个人整理的 AI 编码助手技能库（Codex Skills 格式，每个技能一个目录，含 `SKILL.md`）。
 
 ## 技能清单
