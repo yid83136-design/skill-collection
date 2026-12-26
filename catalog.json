@@ -1,0 +1,104 @@
+{
+  "total": 11,
+  "skills": [
+    {
+      "id": "academic-writing",
+      "name": "academic-writing",
+      "category": "学术写作与论文润色",
+      "description": "学术写作专家。用户说\"写论文\"\"学术写作\"\"文献综述\"\"研究方法\"\"写开题报告\"\"写学位论文\"\"论文润色\"\"学术英语\"\"引用格式\"\"写综述\"时触发。 严格学术标准：仅引用同行评审期刊/会议/学术书籍/学位论文…",
+      "full_description": "学术写作专家。用户说\"写论文\"\"学术写作\"\"文献综述\"\"研究方法\"\"写开题报告\"\"写学位论文\"\"论文润色\"\"学术英语\"\"引用格式\"\"写综述\"时触发。 严格学术标准：仅引用同行评审期刊/会议/学术书籍/学位论文,禁用博客/CSDN/维基百科/新闻(时事分析除外)。引用格式编号制[1][2],参考文献按规范排版。 支持:论文结构规划、文献综述写作、方法论描述、实验数据分析、结论论述。 不适用于：创意写作或营销文案(用正常对话即可),也不适用于论文翻译(那种用 paper-translation)或论文摘要(那种用 paper-summarize-academic)。",
+      "files": 1,
+      "path": "academic-writing/SKILL.md"
+    },
+    {
+      "id": "bilingual-readme-packager",
+      "name": "bilingual-readme-packager",
+      "category": "开源工程、安全与雷达",
+      "description": "为开源仓库打造高辨识度的中英双语 README、Mermaid 架构图、GitHub Topics 标签体系与零门槛上手指南。在开源新项目或升级现有仓库门面时使用。",
+      "full_description": "为开源仓库打造高辨识度的中英双语 README、Mermaid 架构图、GitHub Topics 标签体系与零门槛上手指南。在开源新项目或升级现有仓库门面时使用。",
+      "files": 1,
+      "path": "bilingual-readme-packager/SKILL.md"
+    },
+    {
+      "id": "chinese-sentence-correction",
+      "name": "chinese-sentence-correction",
+      "category": "中文表达与风格定制",
+      "description": "中文病句修改最小编辑。用户说\"改病句\"\"这句对吗\"\"语病\"\"句子不通\"\"这个句子有毛病\"\"修改中文\"时触发。 按一读二找三改四检查流程:读通确定原意→定位九类语病(成分残缺/用词不当/搭配不当/前后矛盾/词序…",
+      "full_description": "中文病句修改最小编辑。用户说\"改病句\"\"这句对吗\"\"语病\"\"句子不通\"\"这个句子有毛病\"\"修改中文\"时触发。 按一读二找三改四检查流程:读通确定原意→定位九类语病(成分残缺/用词不当/搭配不当/前后矛盾/词序颠倒/重复累赘/概念不清/不合逻辑/指代不明)→最小修改(增删调换)→回读复核。 不改原意,不做无关润色。原句无误则原句不变。只输出改后句子不输出解释。 不适用于：学术写作润色(那种用 academic-writing),也不适用于风格转换(那种用 yidie-writing-style)。",
+      "files": 1,
+      "path": "chinese-sentence-correction/SKILL.md"
+    },
+    {
+      "id": "esp32-micropython-debug",
+      "name": "esp32-micropython-debug",
+      "category": "效率优化与硬件调试",
+      "description": "ESP32 与 ESP32-S3 MicroPython 硬件项目（ST7735 彩屏、SSD1306 OLED、SHT3x、MAX6675、I2S 音频）接线核对、mpremote 部署与黑屏/通信故障排查…",
+      "full_description": "ESP32 与 ESP32-S3 MicroPython 硬件项目（ST7735 彩屏、SSD1306 OLED、SHT3x、MAX6675、I2S 音频）接线核对、mpremote 部署与黑屏/通信故障排查技能。",
+      "files": 1,
+      "path": "esp32-micropython-debug/SKILL.md"
+    },
+    {
+      "id": "github-open-source-radar",
+      "name": "github-open-source-radar",
+      "category": "开源工程、安全与雷达",
+      "description": "在 GitHub 上高效挖掘高价值开源项目、过滤停更僵尸仓库、横向对比技术选型并追踪上游仓库更新差异。当需要找开源轮子、调研技术方案、寻找最新参考实现或同步二开项目上游提交时使用。",
+      "full_description": "在 GitHub 上高效挖掘高价值开源项目、过滤停更僵尸仓库、横向对比技术选型并追踪上游仓库更新差异。当需要找开源轮子、调研技术方案、寻找最新参考实现或同步二开项目上游提交时使用。",
+      "files": 1,
+      "path": "github-open-source-radar/SKILL.md"
+    },
+    {
+      "id": "nature-polishing",
+      "name": "nature-polishing",
+      "category": "学术写作与论文润色",
+      "description": "Nature / Nat. Comms. 顶刊风格学术英语润色、段落重构、中译英及 LaTeX 图表排版排障（含句式库与学科片段）",
+      "full_description": "Polish, restructure, or translate academic prose into Nature-leaning English using writing-strategy principles, curated Nature/Nature Communications article patterns, and phrase-level support from Academic Phrasebank. Use whenever the user asks to polish a manuscript paragraph, abstract, introduction, results, discussion, conclusion, title, methods section, or Chinese academic draft for publication-quality English. Also covers LaTeX layout/typesetting (排版) fixes — loose or sparse pages, stranded section headings, figures that don't fill the page or split across pages, \"Float too large\", multi-panel figure arrangement, and Supplementary Information that looks empty — via references/latex-layout.md. Also trigger on general academic/scientific writing requests even without the word \"Nature\", including academic writing, scientific writing, SCI/paper writing, English manuscript polishing, language editing, proofreading, and Chinese phrasings such as 学术写作、科研写作、论文润色、写paper、SCI写作、英文论文润色、语言润色、润色、改写、学术英语、英文写作.",
+      "files": 30,
+      "path": "nature-polishing/SKILL.md"
+    },
+    {
+      "id": "paper-summarize-academic",
+      "name": "paper_summarize",
+      "category": "学术写作与论文润色",
+      "description": "学术论文高级摘要生成(动态 SOP 分类)。用户说\"总结这篇论文\"\"论文摘要\"\"paper summary\"\"论文批判分析\"\"学术论文评价\"\"论文优缺点\"时触发。 按论文主题类型自动选择分析模板:method…",
+      "full_description": "学术论文高级摘要生成(动态 SOP 分类)。用户说\"总结这篇论文\"\"论文摘要\"\"paper summary\"\"论文批判分析\"\"学术论文评价\"\"论文优缺点\"时触发。 按论文主题类型自动选择分析模板:method/dataset/multimodal/tech_report/application/survey/rl_alignment/speech_audio/benchmark/analysis。 输出包含:方法论批判分析(2000+字)、实验评估(1000+字,含数据集分析)、优劣评价、作者质问问题、影响力评估。 遵循 NeurIPS/ICML/ICLR/ACL 审稿标准。 不适用于：论文 PDF 内容提取(那种用 paper-reader),也不适用于论文全文翻译(那种用 paper-translation)。",
+      "files": 1,
+      "path": "paper-summarize-academic/SKILL.md"
+    },
+    {
+      "id": "paper-translation",
+      "name": "paper-translation",
+      "category": "学术写作与论文润色",
+      "description": "ArXiv 论文精读级中文翻译,同步 IMA 知识库+腾讯文档。用户说\"翻译论文\"\"翻译arxiv\"\"论文精读\"\"论文中文翻译\"\"paper translation\"\"translate paper\"\"翻译这…",
+      "full_description": "ArXiv 论文精读级中文翻译,同步 IMA 知识库+腾讯文档。用户说\"翻译论文\"\"翻译arxiv\"\"论文精读\"\"论文中文翻译\"\"paper translation\"\"translate paper\"\"翻译这篇论文\"\"精读翻译\"\"把这篇论文翻译成中文\"\"翻译到知识库\"时触发。 逐段翻译不精简,译注显式标记(> **[译注]**),简称首次标注全称。图片按原文顺序插入,公式保留 LaTeX(\\bm→\\boldsymbol)。 自动校验章节完整性/LaTeX兼容性/参考文献数,生成 IMA 版和腾讯文档版两个版本并自动上传。 不适用于：非学术文章翻译(那种用 universal-translate),也不适用于论文阅读(那种用 paper-reader 或 smart-pdf-reader)。",
+      "files": 1,
+      "path": "paper-translation/SKILL.md"
+    },
+    {
+      "id": "repo-security-hygiene",
+      "name": "repo-security-hygiene",
+      "category": "开源工程、安全与雷达",
+      "description": "代码仓库推送或开源发布前的隐私与密钥安全体检技能。自动排查硬编码 API Key、JSONBin/图床密钥、云服务器公网 IP、个人 Wi-Fi 凭据与误提交的构建缓存。",
+      "full_description": "代码仓库推送或开源发布前的隐私与密钥安全体检技能。自动排查硬编码 API Key、JSONBin/图床密钥、云服务器公网 IP、个人 Wi-Fi 凭据与误提交的构建缓存。",
+      "files": 1,
+      "path": "repo-security-hygiene/SKILL.md"
+    },
+    {
+      "id": "yidie-writing-style",
+      "name": "yidie-writing-style",
+      "category": "中文表达与风格定制",
+      "description": "小龙虾写作风格指南——去 AI 味,保持自然人类语气。用户说\"说话自然点\"\"别像AI\"\"不要那么官方\"\"口语化一点\"\"来点人话\"\"自然语气\"\"去掉AI味\"\"写作风格\"时触发。包含语气要求(直说重点、有态度)、…",
+      "full_description": "小龙虾写作风格指南——去 AI 味,保持自然人类语气。用户说\"说话自然点\"\"别像AI\"\"不要那么官方\"\"口语化一点\"\"来点人话\"\"自然语气\"\"去掉AI味\"\"写作风格\"时触发。包含语气要求(直说重点、有态度)、句式规则(长短交替、少用首先/其次)、中英文混写规范、排版偏好(不过度结构化)、禁用词库(\"很高兴\"\"值得注意的是\"\"综上所述\"等)。注意：此 skill 不是功能工具而是行为指南,所有对话和写作输出场景均应参考。不适用于：学术写作(那种用 academic-writing),学术场景需正式语气。",
+      "files": 1,
+      "path": "yidie-writing-style/SKILL.md"
+    },
+    {
+      "id": "省token",
+      "name": "省token",
+      "category": "效率优化与硬件调试",
+      "description": "切换到极简模式，大幅减少 token 消耗。当用户说\"省token\"\"省着点\"\"token太多\"\"精简模式\"\"少废话\"时触发。此模式下回复极短、跳过解释、避免多余工具调用、不写标记、不说客套话。",
+      "full_description": "切换到极简模式，大幅减少 token 消耗。当用户说\"省token\"\"省着点\"\"token太多\"\"精简模式\"\"少废话\"时触发。此模式下回复极短、跳过解释、避免多余工具调用、不写标记、不说客套话。",
+      "files": 1,
+      "path": "省token/SKILL.md"
+    }
+  ]
+}
