@@ -1,5 +1,5 @@
 {
-  "total": 11,
+  "total": 16,
   "skills": [
     {
       "id": "academic-writing",
@@ -13,11 +13,20 @@
     {
       "id": "bilingual-readme-packager",
       "name": "bilingual-readme-packager",
-      "category": "开源工程、安全与雷达",
+      "category": "开源工程、安全与证据驱动",
       "description": "为开源仓库打造高辨识度的中英双语 README、Mermaid 架构图、GitHub Topics 标签体系与零门槛上手指南。在开源新项目或升级现有仓库门面时使用。",
       "full_description": "为开源仓库打造高辨识度的中英双语 README、Mermaid 架构图、GitHub Topics 标签体系与零门槛上手指南。在开源新项目或升级现有仓库门面时使用。",
       "files": 1,
       "path": "bilingual-readme-packager/SKILL.md"
+    },
+    {
+      "id": "browser-cdp-and-site-adapter",
+      "name": "browser-cdp-and-site-adapter",
+      "category": "大模型网关、自动化、UI质感与实时硬件",
+      "description": "构建高稳定性的浏览器自动化、Chrome MV3 页面监听插件与免导出 Cookie 的登录态站点适配器。在开发电商客服插件、网页自动化 Agent、CDP 控制脚本或把网页封装为确定性 CLI/MCP 工具…",
+      "full_description": "构建高稳定性的浏览器自动化、Chrome MV3 页面监听插件与免导出 Cookie 的登录态站点适配器。在开发电商客服插件、网页自动化 Agent、CDP 控制脚本或把网页封装为确定性 CLI/MCP 工具时使用。",
+      "files": 1,
+      "path": "browser-cdp-and-site-adapter/SKILL.md"
     },
     {
       "id": "chinese-sentence-correction",
@@ -31,20 +40,38 @@
     {
       "id": "esp32-micropython-debug",
       "name": "esp32-micropython-debug",
-      "category": "效率优化与硬件调试",
+      "category": "大模型网关、自动化、UI质感与实时硬件",
       "description": "ESP32 与 ESP32-S3 MicroPython 硬件项目（ST7735 彩屏、SSD1306 OLED、SHT3x、MAX6675、I2S 音频）接线核对、mpremote 部署与黑屏/通信故障排查…",
       "full_description": "ESP32 与 ESP32-S3 MicroPython 硬件项目（ST7735 彩屏、SSD1306 OLED、SHT3x、MAX6675、I2S 音频）接线核对、mpremote 部署与黑屏/通信故障排查技能。",
       "files": 1,
       "path": "esp32-micropython-debug/SKILL.md"
     },
     {
+      "id": "evidence-driven-engineering",
+      "name": "evidence-driven-engineering",
+      "category": "开源工程、安全与证据驱动",
+      "description": "在复杂排障、逆向分析、代码审查、编写技术文档与持续迭代项目时，执行“证据账本调查法、实跑事实核验与 3× 缺陷自动晋升门禁”闭环。",
+      "full_description": "在复杂排障、逆向分析、代码审查、编写技术文档与持续迭代项目时，执行“证据账本调查法、实跑事实核验与 3× 缺陷自动晋升门禁”闭环。",
+      "files": 1,
+      "path": "evidence-driven-engineering/SKILL.md"
+    },
+    {
       "id": "github-open-source-radar",
       "name": "github-open-source-radar",
-      "category": "开源工程、安全与雷达",
+      "category": "开源工程、安全与证据驱动",
       "description": "在 GitHub 上高效挖掘高价值开源项目、过滤停更僵尸仓库、横向对比技术选型并追踪上游仓库更新差异。当需要找开源轮子、调研技术方案、寻找最新参考实现或同步二开项目上游提交时使用。",
       "full_description": "在 GitHub 上高效挖掘高价值开源项目、过滤停更僵尸仓库、横向对比技术选型并追踪上游仓库更新差异。当需要找开源轮子、调研技术方案、寻找最新参考实现或同步二开项目上游提交时使用。",
       "files": 1,
       "path": "github-open-source-radar/SKILL.md"
+    },
+    {
+      "id": "llm-cache-and-context-compression",
+      "name": "llm-cache-and-context-compression",
+      "category": "大模型网关、自动化、UI质感与实时硬件",
+      "description": "优化大模型应用、Agent 工作流与本地 API 代理网关的 Prompt Cache（KV 缓存）命中率、降低输入/输出 Token 消耗并实现无重启上游路由切换。在开发 LLM 网关、Token 监控工具…",
+      "full_description": "优化大模型应用、Agent 工作流与本地 API 代理网关的 Prompt Cache（KV 缓存）命中率、降低输入/输出 Token 消耗并实现无重启上游路由切换。在开发 LLM 网关、Token 监控工具、RAG 管线或长会话智能体时使用。",
+      "files": 1,
+      "path": "llm-cache-and-context-compression/SKILL.md"
     },
     {
       "id": "nature-polishing",
@@ -74,13 +101,31 @@
       "path": "paper-translation/SKILL.md"
     },
     {
+      "id": "realtime-voice-and-webgl-vfx",
+      "name": "realtime-voice-and-webgl-vfx",
+      "category": "大模型网关、自动化、UI质感与实时硬件",
+      "description": "面向实时语音合成（本地极速 TTS 切片与无缝拼接）、ESP32-S3 智能硬件（设备端 MCP Server + 控制/音频双通道分离）及 Three.js 高帧率批处理粒子特效的跨端实时交互架构技能。",
+      "full_description": "面向实时语音合成（本地极速 TTS 切片与无缝拼接）、ESP32-S3 智能硬件（设备端 MCP Server + 控制/音频双通道分离）及 Three.js 高帧率批处理粒子特效的跨端实时交互架构技能。",
+      "files": 1,
+      "path": "realtime-voice-and-webgl-vfx/SKILL.md"
+    },
+    {
       "id": "repo-security-hygiene",
       "name": "repo-security-hygiene",
-      "category": "开源工程、安全与雷达",
+      "category": "开源工程、安全与证据驱动",
       "description": "代码仓库推送或开源发布前的隐私与密钥安全体检技能。自动排查硬编码 API Key、JSONBin/图床密钥、云服务器公网 IP、个人 Wi-Fi 凭据与误提交的构建缓存。",
       "full_description": "代码仓库推送或开源发布前的隐私与密钥安全体检技能。自动排查硬编码 API Key、JSONBin/图床密钥、云服务器公网 IP、个人 Wi-Fi 凭据与误提交的构建缓存。",
       "files": 1,
       "path": "repo-security-hygiene/SKILL.md"
+    },
+    {
+      "id": "ui-anti-slop-cjk",
+      "name": "ui-anti-slop-cjk",
+      "category": "大模型网关、自动化、UI质感与实时硬件",
+      "description": "消除网页、桌面应用与可视化图表的“AI 塑料感（Vibecoded Slop）”，打造具备真实产品质感的中文/双语界面与暗色 SVG 架构图。在设计或重构前端页面、控制台、监控看板、Electron/Taur…",
+      "full_description": "消除网页、桌面应用与可视化图表的“AI 塑料感（Vibecoded Slop）”，打造具备真实产品质感的中文/双语界面与暗色 SVG 架构图。在设计或重构前端页面、控制台、监控看板、Electron/Tauri 界面或系统架构图时使用。",
+      "files": 1,
+      "path": "ui-anti-slop-cjk/SKILL.md"
     },
     {
       "id": "yidie-writing-style",
@@ -94,7 +139,7 @@
     {
       "id": "省token",
       "name": "省token",
-      "category": "效率优化与硬件调试",
+      "category": "大模型网关、自动化、UI质感与实时硬件",
       "description": "切换到极简模式，大幅减少 token 消耗。当用户说\"省token\"\"省着点\"\"token太多\"\"精简模式\"\"少废话\"时触发。此模式下回复极短、跳过解释、避免多余工具调用、不写标记、不说客套话。",
       "full_description": "切换到极简模式，大幅减少 token 消耗。当用户说\"省token\"\"省着点\"\"token太多\"\"精简模式\"\"少废话\"时触发。此模式下回复极短、跳过解释、避免多余工具调用、不写标记、不说客套话。",
       "files": 1,
