@@ -12,7 +12,7 @@
 ## 📚 技能总览 | Skill Catalog
 
 <!-- SKILL-CATALOG:START -->
-当前共收录 **16** 项模块化技能（由 [`scripts/update_catalog.py`](scripts/update_catalog.py) 自动扫描生成）：
+当前共收录 **18** 项模块化技能（由 [`scripts/update_catalog.py`](scripts/update_catalog.py) 自动扫描生成）：
 
 ### 📂 学术写作与论文润色
 
@@ -29,6 +29,13 @@
 | :--- | :--- | :---: |
 | [`chinese-sentence-correction`](chinese-sentence-correction/SKILL.md) | 中文病句修改最小编辑。用户说"改病句""这句对吗""语病""句子不通""这个句子有毛病""修改中文"时触发。 按一读二找三改四检查流程:读通确定原意→定位九类语病(成分残缺/用词不当/搭配不当/前后矛盾/词序… | `1` |
 | [`yidie-writing-style`](yidie-writing-style/SKILL.md) | 小龙虾写作风格指南——去 AI 味,保持自然人类语气。用户说"说话自然点""别像AI""不要那么官方""口语化一点""来点人话""自然语气""去掉AI味""写作风格"时触发。包含语气要求(直说重点、有态度)、… | `1` |
+
+### 📂 AI 智能体驾驭与前沿研究
+
+| 技能目录 | 核心用途 | 文件数 |
+| :--- | :--- | :---: |
+| [`ai-context-and-agent-mastery`](ai-context-and-agent-mastery/SKILL.md) | 高效驾驭 AI 编程与研究智能体的工程化手册，涵盖五级上下文工程（Write/Select/Compress/Isolate）、Guide+Sensor 目标驱动闭环、极简防过度设计决策阶梯、零历史独立审校、… | `1` |
+| [`ai-frontier-radar-research`](ai-frontier-radar-research/SKILL.md) | 系统化追踪、研判与去噪评估 AI 前沿技术的方法论技能。覆盖八大前沿坐标（测试时计算与 RLVR/GRPO、Harness 工程、长期记忆与图谱、MCP/A2A 协议、CUA 与世界模型、消费级显卡显存选型法… | `1` |
 
 ### 📂 开源工程、安全与证据驱动
 

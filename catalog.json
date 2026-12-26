@@ -1,5 +1,5 @@
 {
-  "total": 16,
+  "total": 18,
   "skills": [
     {
       "id": "academic-writing",
@@ -9,6 +9,24 @@
       "full_description": "学术写作专家。用户说\"写论文\"\"学术写作\"\"文献综述\"\"研究方法\"\"写开题报告\"\"写学位论文\"\"论文润色\"\"学术英语\"\"引用格式\"\"写综述\"时触发。 严格学术标准：仅引用同行评审期刊/会议/学术书籍/学位论文,禁用博客/CSDN/维基百科/新闻(时事分析除外)。引用格式编号制[1][2],参考文献按规范排版。 支持:论文结构规划、文献综述写作、方法论描述、实验数据分析、结论论述。 不适用于：创意写作或营销文案(用正常对话即可),也不适用于论文翻译(那种用 paper-translation)或论文摘要(那种用 paper-summarize-academic)。",
       "files": 1,
       "path": "academic-writing/SKILL.md"
+    },
+    {
+      "id": "ai-context-and-agent-mastery",
+      "name": "ai-context-and-agent-mastery",
+      "category": "AI 智能体驾驭与前沿研究",
+      "description": "高效驾驭 AI 编程与研究智能体的工程化手册，涵盖五级上下文工程（Write/Select/Compress/Isolate）、Guide+Sensor 目标驱动闭环、极简防过度设计决策阶梯、零历史独立审校、…",
+      "full_description": "高效驾驭 AI 编程与研究智能体的工程化手册，涵盖五级上下文工程（Write/Select/Compress/Isolate）、Guide+Sensor 目标驱动闭环、极简防过度设计决策阶梯、零历史独立审校、记忆信任边界与评测驱动 Skill 裁剪。在配置 AGENTS.md/CLAUDE.md、设计 Agent Harness、优化 AI 协作效率或防止 AI 输出冗长垃圾代码（AI Slop）时使用。",
+      "files": 1,
+      "path": "ai-context-and-agent-mastery/SKILL.md"
+    },
+    {
+      "id": "ai-frontier-radar-research",
+      "name": "ai-frontier-radar-research",
+      "category": "AI 智能体驾驭与前沿研究",
+      "description": "系统化追踪、研判与去噪评估 AI 前沿技术的方法论技能。覆盖八大前沿坐标（测试时计算与 RLVR/GRPO、Harness 工程、长期记忆与图谱、MCP/A2A 协议、CUA 与世界模型、消费级显卡显存选型法…",
+      "full_description": "系统化追踪、研判与去噪评估 AI 前沿技术的方法论技能。覆盖八大前沿坐标（测试时计算与 RLVR/GRPO、Harness 工程、长期记忆与图谱、MCP/A2A 协议、CUA 与世界模型、消费级显卡显存选型法则、AI for Science 与可信治理）及防炒作实证核验清单。在调研 AI 新范式、评估新模型/新框架、规划本地部署硬件预算或撰写 AI 趋势研报时使用。",
+      "files": 1,
+      "path": "ai-frontier-radar-research/SKILL.md"
     },
     {
       "id": "bilingual-readme-packager",

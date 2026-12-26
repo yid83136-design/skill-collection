@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CATEGORY_RULES = [
     ("学术写作与论文润色", {"academic-writing", "nature-polishing", "paper-summarize-academic", "paper-translation"}),
     ("中文表达与风格定制", {"chinese-sentence-correction", "yidie-writing-style"}),
+    ("AI 智能体驾驭与前沿研究", {"ai-context-and-agent-mastery", "ai-frontier-radar-research"}),
     ("开源工程、安全与证据驱动", {"github-open-source-radar", "repo-security-hygiene", "bilingual-readme-packager", "evidence-driven-engineering"}),
     ("大模型网关、自动化、UI质感与实时硬件", {"llm-cache-and-context-compression", "browser-cdp-and-site-adapter", "ui-anti-slop-cjk", "realtime-voice-and-webgl-vfx", "esp32-micropython-debug", "省token"}),
 ]
