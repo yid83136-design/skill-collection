@@ -15,9 +15,10 @@ ROOT = Path(__file__).resolve().parent.parent
 CATEGORY_RULES = [
     ("学术写作与论文润色", {"academic-writing", "nature-polishing", "paper-summarize-academic", "paper-translation"}),
     ("中文表达与风格定制", {"chinese-sentence-correction", "yidie-writing-style"}),
-    ("AI 智能体驾驭、情报与前沿研究", {"ai-context-and-agent-mastery", "ai-frontier-radar-research", "osint-signal-and-evidence-decision"}),
+    ("计算科学前沿：食品科学、生物分子与材料", {"computational-food-science-and-bioprocess", "biomolecular-and-materials-ai-workflows"}),
+    ("AI 智能体驾驭、情报、量化与商业增长", {"ai-context-and-agent-mastery", "ai-frontier-radar-research", "osint-signal-and-evidence-decision", "quant-microstructure-and-clob-arbitrage", "indie-opencore-and-agent-distribution"}),
     ("开源工程、安全审计与证据驱动", {"github-open-source-radar", "repo-security-hygiene", "security-audit-and-ai-redteam", "bilingual-readme-packager", "evidence-driven-engineering"}),
-    ("高性能系统、网关、自动化、UI与实时硬件", {"local-first-and-high-perf-systems", "llm-cache-and-context-compression", "browser-cdp-and-site-adapter", "ui-anti-slop-cjk", "realtime-voice-and-webgl-vfx", "esp32-micropython-debug", "省token"}),
+    ("高性能系统、网关、自动化、UI与射频硬件", {"local-first-and-high-perf-systems", "rf-sdr-and-lora-mesh-engineering", "llm-cache-and-context-compression", "browser-cdp-and-site-adapter", "ui-anti-slop-cjk", "realtime-voice-and-webgl-vfx", "esp32-micropython-debug", "省token"}),
 ]
 
 CURATED_SHORT_DESC = {

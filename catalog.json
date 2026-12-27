@@ -1,5 +1,5 @@
 {
-  "total": 21,
+  "total": 26,
   "skills": [
     {
       "id": "academic-writing",
@@ -13,7 +13,7 @@
     {
       "id": "ai-context-and-agent-mastery",
       "name": "ai-context-and-agent-mastery",
-      "category": "AI 智能体驾驭、情报与前沿研究",
+      "category": "AI 智能体驾驭、情报、量化与商业增长",
       "description": "高效驾驭 AI 编程与研究智能体的工程化手册，涵盖五级上下文工程（Write/Select/Compress/Isolate）、Guide+Sensor 目标驱动闭环、极简防过度设计决策阶梯、零历史独立审校、…",
       "full_description": "高效驾驭 AI 编程与研究智能体的工程化手册，涵盖五级上下文工程（Write/Select/Compress/Isolate）、Guide+Sensor 目标驱动闭环、极简防过度设计决策阶梯、零历史独立审校、记忆信任边界与评测驱动 Skill 裁剪。在配置 AGENTS.md/CLAUDE.md、设计 Agent Harness、优化 AI 协作效率或防止 AI 输出冗长垃圾代码（AI Slop）时使用。",
       "files": 1,
@@ -22,7 +22,7 @@
     {
       "id": "ai-frontier-radar-research",
       "name": "ai-frontier-radar-research",
-      "category": "AI 智能体驾驭、情报与前沿研究",
+      "category": "AI 智能体驾驭、情报、量化与商业增长",
       "description": "系统化追踪、研判与去噪评估 AI 前沿技术的方法论技能。覆盖八大前沿坐标（测试时计算与 RLVR/GRPO、Harness 工程、长期记忆与图谱、MCP/A2A 协议、CUA 与世界模型、消费级显卡显存选型法…",
       "full_description": "系统化追踪、研判与去噪评估 AI 前沿技术的方法论技能。覆盖八大前沿坐标（测试时计算与 RLVR/GRPO、Harness 工程、长期记忆与图谱、MCP/A2A 协议、CUA 与世界模型、消费级显卡显存选型法则、AI for Science 与可信治理）及防炒作实证核验清单。在调研 AI 新范式、评估新模型/新框架、规划本地部署硬件预算或撰写 AI 趋势研报时使用。",
       "files": 1,
@@ -38,9 +38,18 @@
       "path": "bilingual-readme-packager/SKILL.md"
     },
     {
+      "id": "biomolecular-and-materials-ai-workflows",
+      "name": "biomolecular-and-materials-ai-workflows",
+      "category": "计算科学前沿：食品科学、生物分子与材料",
+      "description": "从头蛋白质/多肽/抗体结合物设计（BoltzGen/BindCraft）、生物分子复合物结构与结合亲和力联合预测（Boltz-2），以及等变机器学习原子间势能面（MACE MLIP）与周期表生成式晶体材料设计…",
+      "full_description": "从头蛋白质/多肽/抗体结合物设计（BoltzGen/BindCraft）、生物分子复合物结构与结合亲和力联合预测（Boltz-2），以及等变机器学习原子间势能面（MACE MLIP）与周期表生成式晶体材料设计（MatterGen）的工程规范与物理校验门禁。在执行 AI 药物发现、从头蛋白/活性肽结合物设计、高通量亲和力筛选或计算材料生成与弛豫评估时使用。",
+      "files": 1,
+      "path": "biomolecular-and-materials-ai-workflows/SKILL.md"
+    },
+    {
       "id": "browser-cdp-and-site-adapter",
       "name": "browser-cdp-and-site-adapter",
-      "category": "高性能系统、网关、自动化、UI与实时硬件",
+      "category": "高性能系统、网关、自动化、UI与射频硬件",
       "description": "构建高稳定性的浏览器自动化、Chrome MV3 页面监听插件与免导出 Cookie 的登录态站点适配器。在开发电商客服插件、网页自动化 Agent、CDP 控制脚本或把网页封装为确定性 CLI/MCP 工具…",
       "full_description": "构建高稳定性的浏览器自动化、Chrome MV3 页面监听插件与免导出 Cookie 的登录态站点适配器。在开发电商客服插件、网页自动化 Agent、CDP 控制脚本或把网页封装为确定性 CLI/MCP 工具时使用。",
       "files": 1,
@@ -56,9 +65,18 @@
       "path": "chinese-sentence-correction/SKILL.md"
     },
     {
+      "id": "computational-food-science-and-bioprocess",
+      "name": "computational-food-science-and-bioprocess",
+      "category": "计算科学前沿：食品科学、生物分子与材料",
+      "description": "计算食品科学、风味/食品组学（Foodomics/Flavoromics）、功能蛋白与活性肽 INFOGEST 模拟消化及致敏性筛查、精准发酵与肠道菌群代谢通量建模（COBRApy/MICOM）、高光谱/近红…",
+      "full_description": "计算食品科学、风味/食品组学（Foodomics/Flavoromics）、功能蛋白与活性肽 INFOGEST 模拟消化及致敏性筛查、精准发酵与肠道菌群代谢通量建模（COBRApy/MICOM）、高光谱/近红外化学计量学防泄漏验证，以及食品热质传递与货架期动力学 PINNs 仿真方法论。在开展食品研发、质谱代谢组学分析、风味去异味设计、膳食-菌群互作建模、食品无损检测建模或食品加工仿真时使用。",
+      "files": 1,
+      "path": "computational-food-science-and-bioprocess/SKILL.md"
+    },
+    {
       "id": "esp32-micropython-debug",
       "name": "esp32-micropython-debug",
-      "category": "高性能系统、网关、自动化、UI与实时硬件",
+      "category": "高性能系统、网关、自动化、UI与射频硬件",
       "description": "ESP32 与 ESP32-S3 MicroPython 硬件项目（ST7735 彩屏、SSD1306 OLED、SHT3x、MAX6675、I2S 音频）接线核对、mpremote 部署与黑屏/通信故障排查…",
       "full_description": "ESP32 与 ESP32-S3 MicroPython 硬件项目（ST7735 彩屏、SSD1306 OLED、SHT3x、MAX6675、I2S 音频）接线核对、mpremote 部署与黑屏/通信故障排查技能。",
       "files": 1,
@@ -83,9 +101,18 @@
       "path": "github-open-source-radar/SKILL.md"
     },
     {
+      "id": "indie-opencore-and-agent-distribution",
+      "name": "indie-opencore-and-agent-distribution",
+      "category": "AI 智能体驾驭、情报、量化与商业增长",
+      "description": "一人公司与独立开发者 Open-Core 商业化分层、AI SaaS 推理毛利护城河、Agent-Native 四件套分发架构（llms.txt 护栏 + MCP + SKILL.md + CLI）、无痛升级…",
+      "full_description": "一人公司与独立开发者 Open-Core 商业化分层、AI SaaS 推理毛利护城河、Agent-Native 四件套分发架构（llms.txt 护栏 + MCP + SKILL.md + CLI）、无痛升级水印与异步任务契约，以及全栈日志/数据库联动 QA 工程方法论。在规划独立软件商业模式、设计 Open-Core/Micro-SaaS 架构、打造 AI Agent 原生分发增长漏斗或构建高可靠付费云服务时使用。",
+      "files": 1,
+      "path": "indie-opencore-and-agent-distribution/SKILL.md"
+    },
+    {
       "id": "llm-cache-and-context-compression",
       "name": "llm-cache-and-context-compression",
-      "category": "高性能系统、网关、自动化、UI与实时硬件",
+      "category": "高性能系统、网关、自动化、UI与射频硬件",
       "description": "优化大模型应用、Agent 工作流与本地 API 代理网关的 Prompt Cache（KV 缓存）命中率、降低输入/输出 Token 消耗并实现无重启上游路由切换。在开发 LLM 网关、Token 监控工具…",
       "full_description": "优化大模型应用、Agent 工作流与本地 API 代理网关的 Prompt Cache（KV 缓存）命中率、降低输入/输出 Token 消耗并实现无重启上游路由切换。在开发 LLM 网关、Token 监控工具、RAG 管线或长会话智能体时使用。",
       "files": 1,
@@ -94,7 +121,7 @@
     {
       "id": "local-first-and-high-perf-systems",
       "name": "local-first-and-high-perf-systems",
-      "category": "高性能系统、网关、自动化、UI与实时硬件",
+      "category": "高性能系统、网关、自动化、UI与射频硬件",
       "description": "高性能本地优先（Local-First）与引擎驱动系统架构设计指南。涵盖 Engine-First 命令总线、Arc 写时复制 O(1) 事务快照与不变量自动回滚、Rust/C 核心+Python/TS 控制…",
       "full_description": "高性能本地优先（Local-First）与引擎驱动系统架构设计指南。涵盖 Engine-First 命令总线、Arc 写时复制 O(1) 事务快照与不变量自动回滚、Rust/C 核心+Python/TS 控制面回测实盘同构、PGlite/DuckDB 嵌入式数据选型、GPU/RAM/NVMe 三级异构流式调度与 System-1 共形预测快路由。在设计桌面软件、编辑器/CAD/游戏引擎、量化系统、本地优先 Web 应用或高性能推理服务时使用。",
       "files": 1,
@@ -112,7 +139,7 @@
     {
       "id": "osint-signal-and-evidence-decision",
       "name": "osint-signal-and-evidence-decision",
-      "category": "AI 智能体驾驭、情报与前沿研究",
+      "category": "AI 智能体驾驭、情报、量化与商业增长",
       "description": "多源公开情报（OSINT）交叉验证、热点趋势侦察与高严谨循证决策写作指南。涵盖社交/预测市场/招聘专利信号三角印证、A/B/C 证据分级、OR/HR/RR 统计量防误译、DCF 敏感性区间纪律、法律与决策过程…",
       "full_description": "多源公开情报（OSINT）交叉验证、热点趋势侦察与高严谨循证决策写作指南。涵盖社交/预测市场/招聘专利信号三角印证、A/B/C 证据分级、OR/HR/RR 统计量防误译、DCF 敏感性区间纪律、法律与决策过程成本核算及锚点防错位通俗表达。在做行业尽调、公司/人物背景研究、热点分析、投研报告或编写循证决策指南时使用。",
       "files": 1,
@@ -137,9 +164,18 @@
       "path": "paper-translation/SKILL.md"
     },
     {
+      "id": "quant-microstructure-and-clob-arbitrage",
+      "name": "quant-microstructure-and-clob-arbitrage",
+      "category": "AI 智能体驾驭、情报、量化与商业增长",
+      "description": "高频订单簿（L2/L3 LOB）微观结构、队列位置与延迟精准回测、做市商库存偏斜与逆向选择防御，以及预测市场混合 CLOB（Polymarket/Kalshi）双边合并套利、NegRisk 组合约束与状态机风…",
+      "full_description": "高频订单簿（L2/L3 LOB）微观结构、队列位置与延迟精准回测、做市商库存偏斜与逆向选择防御，以及预测市场混合 CLOB（Polymarket/Kalshi）双边合并套利、NegRisk 组合约束与状态机风控方法论。在设计高频策略、做市商算法、预测市场套利机器人或跨交易所微观结构研究系统时使用。",
+      "files": 1,
+      "path": "quant-microstructure-and-clob-arbitrage/SKILL.md"
+    },
+    {
       "id": "realtime-voice-and-webgl-vfx",
       "name": "realtime-voice-and-webgl-vfx",
-      "category": "高性能系统、网关、自动化、UI与实时硬件",
+      "category": "高性能系统、网关、自动化、UI与射频硬件",
       "description": "面向实时语音合成（本地极速 TTS 切片与无缝拼接）、ESP32-S3 智能硬件（设备端 MCP Server + 控制/音频双通道分离）及 Three.js 高帧率批处理粒子特效的跨端实时交互架构技能。",
       "full_description": "面向实时语音合成（本地极速 TTS 切片与无缝拼接）、ESP32-S3 智能硬件（设备端 MCP Server + 控制/音频双通道分离）及 Three.js 高帧率批处理粒子特效的跨端实时交互架构技能。",
       "files": 1,
@@ -155,6 +191,15 @@
       "path": "repo-security-hygiene/SKILL.md"
     },
     {
+      "id": "rf-sdr-and-lora-mesh-engineering",
+      "name": "rf-sdr-and-lora-mesh-engineering",
+      "category": "高性能系统、网关、自动化、UI与射频硬件",
+      "description": "嵌入式射频通信、LoRa 离网网格路由协议（Meshtastic SNR 加权受控洪泛与双层加密）、软件定义无线电 ISM 频段协议逆向与解码（rtl_433），以及高可靠嵌入式 C++ 固件防呆测试（帧注入…",
+      "full_description": "嵌入式射频通信、LoRa 离网网格路由协议（Meshtastic SNR 加权受控洪泛与双层加密）、软件定义无线电 ISM 频段协议逆向与解码（rtl_433），以及高可靠嵌入式 C++ 固件防呆测试（帧注入、变异证伪测试与多协议总线诊断）方法论。在开发 LoRa/Sub-GHz 无线硬件、SDR 信号解码或高可靠 ESP32/nRF52 嵌入式固件时使用。",
+      "files": 1,
+      "path": "rf-sdr-and-lora-mesh-engineering/SKILL.md"
+    },
+    {
       "id": "security-audit-and-ai-redteam",
       "name": "security-audit-and-ai-redteam",
       "category": "开源工程、安全审计与证据驱动",
@@ -166,7 +211,7 @@
     {
       "id": "ui-anti-slop-cjk",
       "name": "ui-anti-slop-cjk",
-      "category": "高性能系统、网关、自动化、UI与实时硬件",
+      "category": "高性能系统、网关、自动化、UI与射频硬件",
       "description": "消除网页、桌面应用与可视化图表的“AI 塑料感（Vibecoded Slop）”，打造具备真实产品质感的中文/双语界面与暗色 SVG 架构图。在设计或重构前端页面、控制台、监控看板、Electron/Taur…",
       "full_description": "消除网页、桌面应用与可视化图表的“AI 塑料感（Vibecoded Slop）”，打造具备真实产品质感的中文/双语界面与暗色 SVG 架构图。在设计或重构前端页面、控制台、监控看板、Electron/Tauri 界面或系统架构图时使用。",
       "files": 1,
@@ -184,7 +229,7 @@
     {
       "id": "省token",
       "name": "省token",
-      "category": "高性能系统、网关、自动化、UI与实时硬件",
+      "category": "高性能系统、网关、自动化、UI与射频硬件",
       "description": "切换到极简模式，大幅减少 token 消耗。当用户说\"省token\"\"省着点\"\"token太多\"\"精简模式\"\"少废话\"时触发。此模式下回复极短、跳过解释、避免多余工具调用、不写标记、不说客套话。",
       "full_description": "切换到极简模式，大幅减少 token 消耗。当用户说\"省token\"\"省着点\"\"token太多\"\"精简模式\"\"少废话\"时触发。此模式下回复极短、跳过解释、避免多余工具调用、不写标记、不说客套话。",
       "files": 1,
