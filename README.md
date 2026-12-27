@@ -12,7 +12,7 @@
 ## 📚 技能总览 | Skill Catalog
 
 <!-- SKILL-CATALOG:START -->
-当前共收录 **18** 项模块化技能（由 [`scripts/update_catalog.py`](scripts/update_catalog.py) 自动扫描生成）：
+当前共收录 **21** 项模块化技能（由 [`scripts/update_catalog.py`](scripts/update_catalog.py) 自动扫描生成）：
 
 ### 📂 学术写作与论文润色
 
@@ -30,14 +30,15 @@
 | [`chinese-sentence-correction`](chinese-sentence-correction/SKILL.md) | 中文病句修改最小编辑。用户说"改病句""这句对吗""语病""句子不通""这个句子有毛病""修改中文"时触发。 按一读二找三改四检查流程:读通确定原意→定位九类语病(成分残缺/用词不当/搭配不当/前后矛盾/词序… | `1` |
 | [`yidie-writing-style`](yidie-writing-style/SKILL.md) | 小龙虾写作风格指南——去 AI 味,保持自然人类语气。用户说"说话自然点""别像AI""不要那么官方""口语化一点""来点人话""自然语气""去掉AI味""写作风格"时触发。包含语气要求(直说重点、有态度)、… | `1` |
 
-### 📂 AI 智能体驾驭与前沿研究
+### 📂 AI 智能体驾驭、情报与前沿研究
 
 | 技能目录 | 核心用途 | 文件数 |
 | :--- | :--- | :---: |
 | [`ai-context-and-agent-mastery`](ai-context-and-agent-mastery/SKILL.md) | 高效驾驭 AI 编程与研究智能体的工程化手册，涵盖五级上下文工程（Write/Select/Compress/Isolate）、Guide+Sensor 目标驱动闭环、极简防过度设计决策阶梯、零历史独立审校、… | `1` |
 | [`ai-frontier-radar-research`](ai-frontier-radar-research/SKILL.md) | 系统化追踪、研判与去噪评估 AI 前沿技术的方法论技能。覆盖八大前沿坐标（测试时计算与 RLVR/GRPO、Harness 工程、长期记忆与图谱、MCP/A2A 协议、CUA 与世界模型、消费级显卡显存选型法… | `1` |
+| [`osint-signal-and-evidence-decision`](osint-signal-and-evidence-decision/SKILL.md) | 多源公开情报（OSINT）交叉验证、热点趋势侦察与高严谨循证决策写作指南。涵盖社交/预测市场/招聘专利信号三角印证、A/B/C 证据分级、OR/HR/RR 统计量防误译、DCF 敏感性区间纪律、法律与决策过程… | `1` |
 
-### 📂 开源工程、安全与证据驱动
+### 📂 开源工程、安全审计与证据驱动
 
 | 技能目录 | 核心用途 | 文件数 |
 | :--- | :--- | :---: |
@@ -45,14 +46,16 @@
 | [`evidence-driven-engineering`](evidence-driven-engineering/SKILL.md) | 在复杂排障、逆向分析、代码审查、编写技术文档与持续迭代项目时，执行“证据账本调查法、实跑事实核验与 3× 缺陷自动晋升门禁”闭环。 | `1` |
 | [`github-open-source-radar`](github-open-source-radar/SKILL.md) | 在 GitHub 上高效挖掘高价值开源项目、过滤停更僵尸仓库、横向对比技术选型并追踪上游仓库更新差异。当需要找开源轮子、调研技术方案、寻找最新参考实现或同步二开项目上游提交时使用。 | `1` |
 | [`repo-security-hygiene`](repo-security-hygiene/SKILL.md) | 代码仓库推送或开源发布前的隐私与密钥安全体检技能。自动排查硬编码 API Key、JSONBin/图床密钥、云服务器公网 IP、个人 Wi-Fi 凭据与误提交的构建缓存。 | `1` |
+| [`security-audit-and-ai-redteam`](security-audit-and-ai-redteam/SKILL.md) | 多阶段代码安全审计与 AI/RAG/MCP 应用攻防检验手册。涵盖增量基线 Diff 审校、分层单元审计与二审去误报、会话生命周期与入口异常比对、间接提示词注入带外证明、多轮工具链越权（STAC）、跨租户记忆… | `1` |
 
-### 📂 大模型网关、自动化、UI质感与实时硬件
+### 📂 高性能系统、网关、自动化、UI与实时硬件
 
 | 技能目录 | 核心用途 | 文件数 |
 | :--- | :--- | :---: |
 | [`browser-cdp-and-site-adapter`](browser-cdp-and-site-adapter/SKILL.md) | 构建高稳定性的浏览器自动化、Chrome MV3 页面监听插件与免导出 Cookie 的登录态站点适配器。在开发电商客服插件、网页自动化 Agent、CDP 控制脚本或把网页封装为确定性 CLI/MCP 工具… | `1` |
 | [`esp32-micropython-debug`](esp32-micropython-debug/SKILL.md) | ESP32 与 ESP32-S3 MicroPython 硬件项目（ST7735 彩屏、SSD1306 OLED、SHT3x、MAX6675、I2S 音频）接线核对、mpremote 部署与黑屏/通信故障排查… | `1` |
 | [`llm-cache-and-context-compression`](llm-cache-and-context-compression/SKILL.md) | 优化大模型应用、Agent 工作流与本地 API 代理网关的 Prompt Cache（KV 缓存）命中率、降低输入/输出 Token 消耗并实现无重启上游路由切换。在开发 LLM 网关、Token 监控工具… | `1` |
+| [`local-first-and-high-perf-systems`](local-first-and-high-perf-systems/SKILL.md) | 高性能本地优先（Local-First）与引擎驱动系统架构设计指南。涵盖 Engine-First 命令总线、Arc 写时复制 O(1) 事务快照与不变量自动回滚、Rust/C 核心+Python/TS 控制… | `1` |
 | [`realtime-voice-and-webgl-vfx`](realtime-voice-and-webgl-vfx/SKILL.md) | 面向实时语音合成（本地极速 TTS 切片与无缝拼接）、ESP32-S3 智能硬件（设备端 MCP Server + 控制/音频双通道分离）及 Three.js 高帧率批处理粒子特效的跨端实时交互架构技能。 | `1` |
 | [`ui-anti-slop-cjk`](ui-anti-slop-cjk/SKILL.md) | 消除网页、桌面应用与可视化图表的“AI 塑料感（Vibecoded Slop）”，打造具备真实产品质感的中文/双语界面与暗色 SVG 架构图。在设计或重构前端页面、控制台、监控看板、Electron/Taur… | `1` |
 | [`省token`](省token/SKILL.md) | 切换到极简模式，大幅减少 token 消耗。当用户说"省token""省着点""token太多""精简模式""少废话"时触发。此模式下回复极短、跳过解释、避免多余工具调用、不写标记、不说客套话。 | `1` |
